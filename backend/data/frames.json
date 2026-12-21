@@ -1,0 +1,326 @@
+[
+  {
+    "frame_id": "FRM-001",
+    "timestamp": "2026-12-20T08:00:00Z",
+    "frame_description": "A uniformed security guard unlocks the pedestrian turnstile at the main gate during the morning shift change.",
+    "latitude": 18.52041,
+    "longitude": 73.85672,
+    "altitude": 22.0,
+    "location": "Main Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 98,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "controlled",
+      "simulated_objects": ["person", "guard", "turnstile", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-002",
+    "timestamp": "2026-12-20T08:15:00Z",
+    "frame_description": "Two employees walk along the front sidewalk toward the main building lobby exterior carrying coffee cups.",
+    "latitude": 18.52095,
+    "longitude": 73.85718,
+    "altitude": 24.0,
+    "location": "Main Building Lobby Exterior",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 95,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "public",
+      "simulated_objects": ["person", "employee"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-003",
+    "timestamp": "2026-12-20T08:30:00Z",
+    "frame_description": "A silver sedan pulls into the parking area and parks neatly inside marked visitor slot B2.",
+    "latitude": 18.52122,
+    "longitude": 73.85655,
+    "altitude": 26.5,
+    "location": "Parking Area",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 92,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "public",
+      "simulated_objects": ["vehicle", "car", "sedan"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-004",
+    "timestamp": "2026-12-20T09:05:00Z",
+    "frame_description": "A blue truck enters through the main gate as the security barrier arm rises.",
+    "latitude": 18.52042,
+    "longitude": 73.85674,
+    "altitude": 20.0,
+    "location": "Main Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 88,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "controlled",
+      "simulated_objects": ["vehicle", "truck", "blue truck", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-005",
+    "timestamp": "2026-12-20T09:12:00Z",
+    "frame_description": "The blue truck reverses into loading dock bay 2 while a driver in a high-visibility vest directs the maneuver.",
+    "latitude": 18.52168,
+    "longitude": 73.85764,
+    "altitude": 23.0,
+    "location": "Loading Dock",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 85,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "controlled",
+      "simulated_objects": ["vehicle", "truck", "blue truck", "person", "driver"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-006",
+    "timestamp": "2026-12-20T09:35:00Z",
+    "frame_description": "The blue truck exits the property through the main gate heading east onto the public road.",
+    "latitude": 18.5204,
+    "longitude": 73.8567,
+    "altitude": 21.5,
+    "location": "Main Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 80,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "controlled",
+      "simulated_objects": ["vehicle", "truck", "blue truck", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-007",
+    "timestamp": "2026-12-20T10:20:00Z",
+    "frame_description": "A person walking near the parking area moves along the edge walkway carrying a black backpack.",
+    "latitude": 18.52128,
+    "longitude": 73.85662,
+    "altitude": 25.0,
+    "location": "Parking Area",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 74,
+      "lighting": "daylight",
+      "weather": "partly_cloudy",
+      "zone_access": "public",
+      "simulated_objects": ["person", "backpack"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-008",
+    "timestamp": "2026-12-20T10:26:00Z",
+    "frame_description": "A person continues walking across row C of the parking area toward the main building lobby exterior.",
+    "latitude": 18.52116,
+    "longitude": 73.85689,
+    "altitude": 25.0,
+    "location": "Parking Area",
+    "metadata": {
+      "drone_id": "DG-DRONE-01",
+      "battery_pct": 72,
+      "lighting": "daylight",
+      "weather": "partly_cloudy",
+      "zone_access": "public",
+      "simulated_objects": ["person"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-009",
+    "timestamp": "2026-12-20T12:15:00Z",
+    "frame_description": "A facilities worker with a wheeled tool cart inspects an exterior HVAC unit in the warehouse courtyard.",
+    "latitude": 18.52185,
+    "longitude": 73.85792,
+    "altitude": 28.0,
+    "location": "Warehouse Courtyard",
+    "metadata": {
+      "drone_id": "DG-DRONE-02",
+      "battery_pct": 94,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "worker", "tool cart"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-010",
+    "timestamp": "2026-12-20T13:40:00Z",
+    "frame_description": "The north perimeter gravel patrol path is completely clear with intact chain-link fencing and no activity observed.",
+    "latitude": 18.52218,
+    "longitude": 73.85705,
+    "altitude": 32.0,
+    "location": "North Perimeter",
+    "metadata": {
+      "drone_id": "DG-DRONE-02",
+      "battery_pct": 89,
+      "lighting": "daylight",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["fence"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-011",
+    "timestamp": "2026-12-20T15:50:00Z",
+    "frame_description": "The blue truck returns later in the day and pauses briefly outside the main gate before re-entering the property.",
+    "latitude": 18.52041,
+    "longitude": 73.85675,
+    "altitude": 21.0,
+    "location": "Main Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-02",
+      "battery_pct": 76,
+      "lighting": "daylight",
+      "weather": "partly_cloudy",
+      "zone_access": "controlled",
+      "simulated_objects": ["vehicle", "truck", "blue truck", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-012",
+    "timestamp": "2026-12-20T15:58:00Z",
+    "frame_description": "The blue truck parks near loading dock bay 2 with its rear cargo doors closed and no dock staff visible nearby.",
+    "latitude": 18.52169,
+    "longitude": 73.85766,
+    "altitude": 22.5,
+    "location": "Loading Dock",
+    "metadata": {
+      "drone_id": "DG-DRONE-02",
+      "battery_pct": 74,
+      "lighting": "daylight",
+      "weather": "partly_cloudy",
+      "zone_access": "controlled",
+      "simulated_objects": ["vehicle", "truck", "blue truck"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-013",
+    "timestamp": "2026-12-20T18:10:00Z",
+    "frame_description": "A person stands directly outside the locked restricted east gate, looking through the metal bars toward the courtyard.",
+    "latitude": 18.52152,
+    "longitude": 73.85842,
+    "altitude": 19.5,
+    "location": "Restricted East Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-03",
+      "battery_pct": 91,
+      "lighting": "dusk",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-014",
+    "timestamp": "2026-12-20T18:19:00Z",
+    "frame_description": "A person remains near the restricted east gate, holding a mobile phone close to the card reader while waiting.",
+    "latitude": 18.52153,
+    "longitude": 73.85841,
+    "altitude": 19.0,
+    "location": "Restricted East Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-03",
+      "battery_pct": 88,
+      "lighting": "dusk",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "gate", "phone"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-015",
+    "timestamp": "2026-12-20T18:28:00Z",
+    "frame_description": "The same person is still staying near the restricted east gate after 18 minutes, pacing slowly along the fence line.",
+    "latitude": 18.52155,
+    "longitude": 73.8584,
+    "altitude": 18.5,
+    "location": "Restricted East Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-03",
+      "battery_pct": 85,
+      "lighting": "dusk",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "gate", "fence"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-016",
+    "timestamp": "2026-12-20T20:00:00Z",
+    "frame_description": "Overhead lights illuminate a mostly empty parking area with a single white delivery van parked neatly in slot A4.",
+    "latitude": 18.52124,
+    "longitude": 73.85658,
+    "altitude": 27.0,
+    "location": "Parking Area",
+    "metadata": {
+      "drone_id": "DG-DRONE-03",
+      "battery_pct": 70,
+      "lighting": "night_lit",
+      "weather": "clear",
+      "zone_access": "public",
+      "simulated_objects": ["vehicle", "van", "white van"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-017",
+    "timestamp": "2026-12-20T23:02:00Z",
+    "frame_description": "At night under low lighting, a person enters the restricted zone by slipping through a partially open restricted east gate.",
+    "latitude": 18.52154,
+    "longitude": 73.85838,
+    "altitude": 18.0,
+    "location": "Restricted East Gate",
+    "metadata": {
+      "drone_id": "DG-DRONE-04",
+      "battery_pct": 96,
+      "lighting": "night_low",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "gate"],
+      "is_simulated": true
+    }
+  },
+  {
+    "frame_id": "FRM-018",
+    "timestamp": "2026-12-20T23:10:00Z",
+    "frame_description": "At night inside the restricted warehouse courtyard, a person walks quickly between storage containers holding a small flashlight.",
+    "latitude": 18.52182,
+    "longitude": 73.85795,
+    "altitude": 20.5,
+    "location": "Warehouse Courtyard",
+    "metadata": {
+      "drone_id": "DG-DRONE-04",
+      "battery_pct": 93,
+      "lighting": "night_low",
+      "weather": "clear",
+      "zone_access": "restricted",
+      "simulated_objects": ["person", "flashlight", "container"],
+      "is_simulated": true
+    }
+  }
+]

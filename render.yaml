@@ -1,0 +1,28 @@
+services:
+  - type: web
+    name: droneguard-ai-api
+    runtime: python
+    rootDir: backend
+    # Note: Persistent disks require a paid Render plan (Starter or higher).
+    # On Render's Free tier, remove the `disk` block and note SQLite will be ephemeral.
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    disk:
+      name: droneguard-sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.10.11
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GEMINI_MODEL
+        value: gemini-3.5-flash-lite
+      - key: ALLOWED_ORIGINS
+        sync: false
+      - key: DATABASE_URL
+        value: sqlite:////var/data/droneguard.db
+      - key: AUTO_INDEX_ON_STARTUP
+        value: "true"
